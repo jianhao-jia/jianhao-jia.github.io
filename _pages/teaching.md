@@ -46,8 +46,14 @@ nav_order: 3
           <ul class="list-group list-group-flush service-list">
             <li class="list-group-item"><span class="fw-semibold">MOR</span></li>
             <li class="list-group-item"><span class="fw-semibold">TCS</span></li>
+            <li class="list-group-item"><span class="fw-semibold">I&amp;C</span></li>
             <li class="list-group-item"><span class="fw-semibold">AAMAS</span></li>
             <li class="list-group-item"><span class="fw-semibold">SODA</span></li>
+            <li class="list-group-item"><span class="fw-semibold">ISAAC</span></li>
+            <li class="list-group-item"><span class="fw-semibold">WINE</span></li>
+            <li class="list-group-item"><span class="fw-semibold">EC</span></li>
+            <li class="list-group-item"><span class="fw-semibold">STACS</span></li>
+            <li class="list-group-item"><span class="fw-semibold">FOCS</span></li>
           </ul>
         </div>
 
