@@ -2,7 +2,6 @@
 layout: page
 permalink: /publications/
 title: publications
-description: publications by categories in reversed chronological order.
 nav: true
 nav_order: 2
 ---
@@ -15,6 +14,6 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography %}
+{% bibliography --group_by type --group_order ascending %}
 
 </div>
